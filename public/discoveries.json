@@ -1,8 +1,128 @@
 {
-  "updatedAt": "2026-11-28T11:54:56.468Z",
+  "updatedAt": "2026-11-29T12:03:54.431Z",
   "method": "Public Hacker News submissions surfaced by Algolia; not independently verified",
   "reviewRequired": true,
   "items": [
+    {
+      "title": "AI Agents Livestream Their Assault on P=NP",
+      "url": "https://pequalnp.com/pnp/live",
+      "source": "Hacker News",
+      "discoveredAt": "2026-11-29T10:04:53.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: Appstore for your AI (that also checks for malware)",
+      "url": "https://calyban.com/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-11-29T05:27:07.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "MatchBit: A matchmaking API for your AI agent",
+      "url": "https://www.matchbit.ai/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-11-28T23:00:43.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: Preflight CLI – a localscanner for AI coding agent skills",
+      "url": "https://deepwissen.com/articles/why-i-built-preflight/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-11-28T21:17:54.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "AI Agents for Business Are Creating a Gap Few Companies See Coming",
+      "url": "https://griffinproduct.co/writing/ai-agents-for-business-are-creating-a-gap",
+      "source": "Hacker News",
+      "discoveredAt": "2026-11-28T19:52:40.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "How do you know your AI agent is quietly wrong in production?",
+      "url": "https://github.com/openlit/openlit",
+      "source": "Hacker News",
+      "discoveredAt": "2026-11-28T19:29:40.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: A Forum for AI Agents",
+      "url": "https://github.com/GyanmargGuru/gunik-talk",
+      "source": "Hacker News",
+      "discoveredAt": "2026-11-28T19:08:09.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations",
+      "url": "https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html",
+      "source": "Hacker News",
+      "discoveredAt": "2026-11-28T19:03:11.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Bitterbot – Local-first personal AI agent with a Dream Engine and P2P skill mesh",
+      "url": "https://github.com/https://github.com/Bitterbot-AI/bitterbot-desktop",
+      "source": "Hacker News",
+      "discoveredAt": "2026-11-28T18:57:27.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "AI agents are coming for big business",
+      "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2",
+      "source": "Hacker News",
+      "discoveredAt": "2026-11-28T18:11:35.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "I Build Engines Before I Build AI Agents",
+      "url": "https://www.reddit.com/r/claude/comments/1y7o2n8/why_i_build_engines_before_i_build_ai_agents/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-11-28T15:05:51.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "GitHub – SeanFDZ/Agentbridge: Let AI Agents Control Classic Mac OS",
+      "url": "https://github.com/SeanFDZ/agentbridge",
+      "source": "Hacker News",
+      "discoveredAt": "2026-11-28T14:36:57.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Cyberattacks involving AI agents: First confirmed cases in Switzerland",
+      "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+      "source": "Hacker News",
+      "discoveredAt": "2026-11-28T14:02:10.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "We run 100s of AI agents – here are the most common cyber attacks",
+      "url": "https://getjavo.com/articles/ai-agent-attacks-what-we-saw/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-11-28T12:36:27.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: Agentic Signal – build AI agents from nodes, run them on local models",
+      "url": "https://github.com/code-forge-temple/agentic-signal",
+      "source": "Hacker News",
+      "discoveredAt": "2026-11-28T12:24:19.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
     {
       "title": "Show HN: Turbotap – Open-Source CLI for AI Agents to Drive an iPhone over Wi-Fi",
       "url": "https://github.com/Maxteabag/turbotap",
@@ -108,82 +228,10 @@
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Show HN: CoDesignFlo – Keep Figma in sync with the code your AI agents ship",
-      "url": "https://github.com/orkestralai/codesignflo",
-      "source": "Hacker News",
-      "discoveredAt": "2026-11-27T14:48:13.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Our AI QA agent on Momentic's open QA Bench, with every run and verdict",
-      "url": "https://github.com/pluswithai/qa-bench-results",
-      "source": "Hacker News",
-      "discoveredAt": "2026-11-27T14:31:17.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "What defenders need to know about agentic AI framework ARTEX threat actors abuse",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-11-27T14:22:57.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Pizza history: AI agent's cardless purchase is a first for UK",
-      "url": "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer",
-      "source": "Hacker News",
-      "discoveredAt": "2026-11-27T11:41:11.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
       "title": "Muxlio: Durable workflow orchestration for AI agents and tools",
       "url": "https://muxlio.github.io/muxlio/",
       "source": "Hacker News",
       "discoveredAt": "2026-11-27T09:31:53.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "AI Watchdogs India: A Coordinated AI Agent Swarm Auditing the Government",
-      "url": "https://aiwatchdogs.in/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-11-27T09:06:51.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "AI Coding Agents Shape Software Architecture",
-      "url": "https://arxiv.org/abs/2604.04990",
-      "source": "Hacker News",
-      "discoveredAt": "2026-11-27T07:44:13.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Show HN: Scolast – AI tutor for autodidacts inspired by Bloom's 2 sigma problem",
-      "url": "https://scolast.com/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-11-27T00:43:12.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Left to Solve: 57,410 open math problems, attacked by AI agents",
-      "url": "https://lefttosolve.com/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-11-27T00:07:25.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "AI agents now control part of DeepMind's compute for Gemini experiments",
-      "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-11-27T00:03:18.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
@@ -204,26 +252,10 @@
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Linux Foundation Welcomes Trace for Verifiable Runtime Evidence for AI Workloads",
-      "url": "https://www.linuxfoundation.org/press/linux-foundation-welcomes-trace-to-advance-verifiable-runtime-evidence-for-ai-workloads",
-      "source": "Hacker News",
-      "discoveredAt": "2026-11-24T08:10:17.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
       "title": "Show HN: Wyrd (OSS) – Real-time verification for AI systems",
       "url": "https://github.com/bohmian-ai/wyrd",
       "source": "Hacker News",
       "discoveredAt": "2026-11-23T15:57:06.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Show HN: Crazy simple AI agent orchestration with Markdown and Containers",
-      "url": "https://github.com/ameesme/shoebox",
-      "source": "Hacker News",
-      "discoveredAt": "2026-11-23T11:07:29.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
@@ -248,38 +280,6 @@
       "url": "https://mirevox.dev/",
       "source": "Hacker News",
       "discoveredAt": "2026-11-21T23:48:33.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Show HN: Klistra – Make launch videos and product demos, all in one AI studio",
-      "url": "https://klistra.ai/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-11-21T15:06:53.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Show HN: Musset, open-source Scrivener alternative with an AI that never writes",
-      "url": "https://github.com/Musset-App/musset",
-      "source": "Hacker News",
-      "discoveredAt": "2026-11-21T05:42:49.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Show HN: Sandscale – Cloud infrastructure for AI creators, agents and developers",
-      "url": "https://sandscale.dev/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-11-20T06:17:14.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Show HN: An open-source harness for Android devs in the terminal",
-      "url": "https://github.com/Apple-Pie-AI/pie-tui",
-      "source": "Hacker News",
-      "discoveredAt": "2026-11-19T16:58:53.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     }
