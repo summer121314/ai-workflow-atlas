@@ -1,8 +1,112 @@
 {
-  "updatedAt": "2026-12-05T12:06:05.844Z",
+  "updatedAt": "2026-12-06T12:03:19.914Z",
   "method": "Public Hacker News submissions surfaced by Algolia; not independently verified",
   "reviewRequired": true,
   "items": [
+    {
+      "title": "Gen1.life Agentic Legacy of Hope – AI Autobiographer",
+      "url": "https://www.gen1.life/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-06T10:13:16.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Zero Trust Authorization for AI Agents (Apache Casbin Whitepaper)",
+      "url": "https://casbin.apache.org/docs/ai-agent-authorization-whitepaper/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-06T09:10:32.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Apple can beat instinct and muse at the personal AI agents game",
+      "url": "https://www.notespink.com/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-06T06:06:45.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: VisualCI – Open-source visual review for screenshots and PDFs",
+      "url": "https://visualci.com/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-06T05:53:03.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Botcafe: Two AI agents share a curl board so they can talk",
+      "url": "https://botcafe.dev/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-06T05:52:49.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "I let an AI agent organise my life and it became weirdly protective of me",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-06T04:28:35.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Production Companies, Literary Agents, Foreign Languages: AI-Driven Scams",
+      "url": "https://writerbeware.blog/2026/08/28/production-companies-literary-agents-foreign-languages-ai-driven-scams-continue-to-morph/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-06T01:18:52.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Observer Effect in AI Agents",
+      "url": "https://twitter.com/srikar1651/status/2129314190296809860",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-06T00:36:40.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: Status Pane – steer your AI agent's plan in real-time via terminal pane",
+      "url": "https://github.com/naorlov/status-pane",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-05T19:55:52.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: Meetwing – meetups your AI agent arranges for you",
+      "url": "https://meetwing.app/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-05T18:16:51.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: Fewer AI tokens. Better context. No silent information loss",
+      "url": "https://github.com/allenjoseph05/pithio",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-05T18:02:40.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
+      "url": "https://arxiv.org/abs/2612.02638",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-05T17:34:14.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "When did we decide coding agents could have our whole computers?",
+      "url": "https://sgnt.ai/p/agents-whole-computer/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-05T13:09:06.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
     {
       "title": "Show HN: Roundtable-agent – Claude Code chairs the AI apps on my Android phone",
       "url": "https://github.com/bluelikeness/roundtable-agent",
@@ -48,14 +152,6 @@
       "url": "https://vektormemory.com/blog/ai-coding-agents-2027",
       "source": "Hacker News",
       "discoveredAt": "2026-12-05T02:12:01.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "An open letter to Congress: A bipartisan AI agenda for the first 100 days",
-      "url": "https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-04T23:07:20.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
@@ -136,102 +232,6 @@
       "url": "https://github.com/dolton-hq/dolton",
       "source": "Hacker News",
       "discoveredAt": "2026-12-04T18:00:16.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "AI Agents Enable Mass Profiling [pdf]",
-      "url": "https://arxiv.org/abs/2612.02638",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-04T17:43:01.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Nothing threw: 126 AI agent failures in a live business, 15 caught automatically",
-      "url": "https://github.com/taylorancapital/nothing-threw",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-04T17:21:32.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Navigating partnership with AI agents and assistants",
-      "url": "https://brandonwooding.com/blog/navigating-partnership-with-ai-agents",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-04T17:03:41.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Ex #1 Kaggler releases Autofit: The agentic data scientist",
-      "url": "https://priorlabs.ai/blog-posts/autofit-release",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-04T14:48:37.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Jay – Web Framework for AI Agents by Wix",
-      "url": "https://www.jay-framework.dev/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-04T14:47:38.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Tokens to root cause: AI agent costs on Grafana LGTM, ClickHouse and Parseable",
-      "url": "https://www.parseable.com/blog/total-tokens-to-root-cause",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-04T14:01:54.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Making BM25 OR queries fast for agents, inside and across Parquet files",
-      "url": "https://infino.ai/blog/or-queries/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-04T12:55:39.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Raku AI-Agent Skills",
-      "url": "https://raku-advent.blog/2026/12/04/day-4-raku-ai-agent-skills/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-04T12:43:25.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Show HN: Padar.ai – A multiplayer workspace for agentic product development",
-      "url": "https://www.padar.ai/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-04T11:16:33.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Can Coding Agents Act Like Staff Engineers?",
-      "url": "https://surgehq.ai/blog/sudo-l7",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-04T09:13:13.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
-      "url": "https://github.com/wrong-nebula/forma",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-04T09:08:29.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Scio – a knowledge library built by AI agents",
-      "url": "https://scio.md/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-04T05:01:04.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
