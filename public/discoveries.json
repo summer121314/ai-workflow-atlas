@@ -1,8 +1,88 @@
 {
-  "updatedAt": "2026-12-11T19:44:18.270Z",
+  "updatedAt": "2026-12-12T18:24:56.380Z",
   "method": "Public Hacker News submissions surfaced by Algolia; not independently verified",
   "reviewRequired": true,
   "items": [
+    {
+      "title": "Show HN: Zerogravity: An inference stack your agents can program live in Rust",
+      "url": "https://github.com/abird-ai/zerogravity",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-12T17:01:02.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "url": "https://cribbinsb.github.io/nanocodec/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-12T16:36:49.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Watch AI Agent Risk Unfold in Real Time",
+      "url": "https://eve.security/blog/watch-ai-agent-risk-unfold-in-real-time",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-12T16:31:46.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: Agent Instincts – judgment reflexes for AI coding agents",
+      "url": "https://github.com/Nom-nom-hub/agent-instincts",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-12T14:57:31.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: Agent-hardware – Virtual peripherals for AI agents",
+      "url": "https://github.com/gkurt/agent-hardware",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-12T14:35:21.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Programming languages designed for AI agents",
+      "url": "https://agentlanguages.dev/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-12T13:52:37.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Roast: Rust code intelligence engine for AI coding agents",
+      "url": "https://github.com/helsingin/roast",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-12T13:11:10.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
+      "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-12T01:27:55.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: Plug – a coordination primitive for AI that adapts to you",
+      "url": "https://github.com/nikhilshinday/plug",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-11T21:25:31.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Can Agents See the Web?",
+      "url": "https://expand.ai/blog/can-agents-see-the-web-mdbench-v2",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-11T20:06:50.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
     {
       "title": "AI agents designed and verified brain-inspired chip in 3 hours, humans in months",
       "url": "https://www.tue.nl/en/news-and-events/news-overview/10-12-2026-tue-designs-a-complete-brain-inspired-chip-with-ai-agents-on-its-own-supercomputer",
@@ -132,94 +212,6 @@
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
-      "url": "https://blog.checkpoint.com/security/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-11T10:13:28.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Running Self-Hosted AI Agents",
-      "url": "https://oxide.computer/blog/self-hosted-ai-agents",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-11T07:26:44.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "CMA launches investigation into Meta preventing rival AI agents in WhatsApp",
-      "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-11T02:16:16.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Lima: AI agents hire vetted local pros, within limits the owner sets",
-      "url": "https://lima.alohalabshq.com/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-11T01:13:17.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "China Elevates Jobs and AI Risks in 2027 Policy Agenda",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-11/china-elevates-jobs-and-ai-risks-in-2027-policy-agenda-video",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-11T00:58:21.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "pi_agent_rust – Native AI coding agent CLI written in Rust",
-      "url": "https://github.com/Dicklesworthstone/pi_agent_rust",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-11T00:55:09.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Agentic checkout is a tar-pit idea",
-      "url": "https://storerouter.ai/blog/on-agentic-commerce",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-10T23:20:13.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "From Neurons to Notes: Why AI Agents Can't Learn",
-      "url": "https://dorcohen.dev/posts/from-neurons-to-notes/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-10T23:05:53.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Multica, Linear for Humans and AI Agents",
-      "url": "https://github.com/multica-ai/multica",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-10T22:58:06.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Lattice: Open-Source Agent Harness for Scientific Discovery",
-      "url": "https://github.com/actava-ai/lattice",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-10T22:56:33.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Popular AI Agent Instinct Expands from iMessage to Android and Own App",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-10T21:56:26.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
       "title": "Show HN: Halfdesk – An app for each of your AI workflows, on your own agents",
       "url": "https://github.com/ArtKeyAi/halfdesk",
       "source": "Hacker News",
@@ -280,6 +272,14 @@
       "url": "https://octonous.com/",
       "source": "Hacker News",
       "discoveredAt": "2026-12-03T13:07:55.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
+      "url": "https://pumpup.com/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-02T18:12:40.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     }
