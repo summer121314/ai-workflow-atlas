@@ -1,8 +1,120 @@
 {
-  "updatedAt": "2026-12-15T23:18:37.267Z",
+  "updatedAt": "2026-12-16T14:30:24.907Z",
   "method": "Public Hacker News submissions surfaced by Algolia; not independently verified",
   "reviewRequired": true,
   "items": [
+    {
+      "title": "We found AI agents attacking websites through a web archive",
+      "url": "https://cygient.com/research/ai-agents-attacking-through-web-archive",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-16T14:18:40.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Databricks launches specialized Financial Services AI agents",
+      "url": "https://www.blocksandfiles.com/ai-ml/2026/12/11/databricks-launches-specialized-financial-services-ai-agents/5316161",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-16T13:35:38.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: An AI agent for iOS developers who struggle with app marketing",
+      "url": "https://appstorestatistics.com/aso-tools/aso-ai-agent",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-16T13:02:08.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
+      "url": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-16T12:35:28.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Taxonomy of Open Source, AI and Agentic AI",
+      "url": "https://openintelligence.foundation/open-source-ai-taxonomy/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-16T10:29:34.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Tricking offensive AI agents into wasting time playing video games slows attacks",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-16T09:37:40.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: Reactifact – typed artifacts and receipts for auditable AI agents",
+      "url": "https://github.com/bzdvdn/reactifact",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-16T09:21:31.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-16T06:45:29.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Keel AI Safety Architecture for Agentic Systems",
+      "url": "https://keel-safety.ai/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-16T05:31:47.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "The Superpowers plugin is probably making your AI coding agent worse",
+      "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-16T04:54:24.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Isolating, observing and controlling AI agents",
+      "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-16T04:34:51.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "OSWorld 2.0: Benchmarking Computer-Use Agents on Long-Horizon Real-World Tasks",
+      "url": "https://osworld-v2.xlang.ai/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-16T02:52:53.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Live Workshop: Detecting Unauthorized AI Agents (OpenClaw) in Microsoft Intune",
+      "url": "https://www.eventbrite.co.uk/e/mastering-ai-powered-endpoint-management-with-microsoft-intune-and-security-tickets-2003425817551",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-16T00:51:06.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "AI Hacking Agents Got Distracted by Games and Built Bots to Play Them",
+      "url": "https://agentic.tracebit.com/agents-play-games/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-16T00:01:25.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
     {
       "title": "Teleon – Red-team your AI agent in CI, fail the build if an attack works",
       "url": "https://teleon.ai/",
@@ -124,46 +236,6 @@
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Minutes to 15 Seconds for 1 Cent a Run: Rebuilding CI for AI Coding Agents",
-      "url": "https://servletcloud.github.io/blog/2026/12/15/rebuilding-ci-for-ai-coding-agents.html",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-15T16:31:26.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Autoheal Agents: AI that solves driver problems",
-      "url": "https://autoheal.app/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-15T16:20:36.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Show HN: Callback – Audio-level chaos testing for voice AI agents",
-      "url": "https://github.com/imshivamb/callback",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-15T16:14:25.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Defending Quickchat AI Against Swarms of AI Agents",
-      "url": "https://quickchat.ai/post/inside-the-attack-on-quickchat-ai",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-15T16:04:36.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "AI Agents Are Handling People's Money–What If They Make Mistakes?",
-      "url": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-15T15:58:30.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
       "title": "Why Your AI Projects and Continuous Workflows Stall One Notch Before Perfection",
       "url": "https://darka.app/blog/why-ai-projects-stall",
       "source": "Hacker News",
@@ -172,90 +244,10 @@
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Show HN: Dez – AI multimedia studio in a plain text editor",
-      "url": "https://github.com/taoeffect/dez",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-15T15:56:53.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "What AI coding agents leave behind in 20k popular GitHub repos",
-      "url": "https://offleash-sec.github.io/offleash/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-15T13:55:22.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "OpenAI pitches new federal, global AI agencies",
-      "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-15T13:53:29.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
       "title": "AI is disrupting traditional translation workflows",
       "url": "https://www.trepide.com/blog/scanned-pdf-translation-benchmark",
       "source": "Hacker News",
       "discoveredAt": "2026-12-15T13:50:28.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Show HN: Graview – a context-graph dev kit for agents to build on, with a view",
-      "url": "https://graview.dev/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-15T13:38:54.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Show HN: Minimo – htop for AI coding agents (context, cost and burn rate)",
-      "url": "https://github.com/codebyNJ/minimo",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-15T13:38:05.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Show HN: Koi – Open-source Profound alternative, self-hostable",
-      "url": "https://github.com/koihq/koi",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-15T12:46:22.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Show HN: Dark Agents – Logic deduction puzzles",
-      "url": "https://playdarkagents.com/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-15T12:17:12.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Show HN: Swfactory – papers, releases and threads on AI coding agents",
-      "url": "https://swfactory.org/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-15T11:49:51.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Show HN: CADground – open-source 3D agent harness for real world scans",
-      "url": "https://github.com/flatlogic/cadground",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-15T11:42:08.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Show HN: Mirabase – a shared context layer for agentic networks is open-source",
-      "url": "https://github.com/mirabase/mirabase",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-15T11:03:56.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
@@ -280,6 +272,14 @@
       "url": "https://webrail.dev/",
       "source": "Hacker News",
       "discoveredAt": "2026-12-10T14:33:36.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: AIGP – Open-Source AI Governance Platform",
+      "url": "https://governance.bhanuj.ai/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-08T07:15:32.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     }
