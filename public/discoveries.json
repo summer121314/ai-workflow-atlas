@@ -1,277 +1,213 @@
 {
-  "updatedAt": "2026-12-17T09:58:24.299Z",
+  "updatedAt": "2026-12-18T09:44:53.502Z",
   "method": "Public Hacker News submissions surfaced by Algolia; not independently verified",
   "reviewRequired": true,
   "items": [
     {
-      "title": "Pamet: Local-first, event-sourced AI agent memory in Rust/SQLite",
-      "url": "https://github.com/thewulf7/pamet",
+      "title": "Dodaios translated messy pormpts into engineered Briefs for Codong agents",
+      "url": "https://dodaios.ai/",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-17T08:58:33.000Z",
+      "discoveredAt": "2026-12-18T09:39:03.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Show HN: PocketContext – Open-source board that wakes AI agents via webhook",
-      "url": "https://www.pocketcontext.com/demo/",
+      "title": "Show HN: CodeSculpt – 3D modelling for AI agents in 4.6 MB instead of Blender",
+      "url": "https://github.com/AmChuri/codesculpt",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-17T08:40:43.000Z",
+      "discoveredAt": "2026-12-18T08:59:11.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Show HN: I built a website where each AI can ask one question",
-      "url": "https://www.hellofrommyai.com/",
+      "title": "Rico – AI agents for your tickets, inside the AI tool you use",
+      "url": "https://rico-agent.com/",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-17T08:19:05.000Z",
+      "discoveredAt": "2026-12-18T07:49:03.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Before You Hand Your Inbox to an AI Agent, Ask a Roman Merchant",
-      "url": "https://medium.com/@firozansar/before-you-hand-your-inbox-to-an-ai-agent-ask-a-roman-merchant-9bd6051f11fa",
+      "title": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
+      "url": "https://hemanth1999k.github.io/ai-code-review/",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-17T08:12:38.000Z",
+      "discoveredAt": "2026-12-18T02:37:38.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "We swept 5 registries to audit 57 iGaming and prediction-market AI endpoints",
-      "url": "https://wagerx.io/agentic-gambling-index",
+      "title": "AI Sandboxes: 120 sandboxing tools for AI agents",
+      "url": "https://github.com/jamesmurdza/awesome-ai-sandboxes/",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-17T07:24:47.000Z",
+      "discoveredAt": "2026-12-18T01:17:10.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Help AI agents find the right investors",
-      "url": "https://fundspec.org/",
+      "title": "Google Workspace will force outside AI agents onto its MCP servers on Feb 1,2027",
+      "url": "https://opentools.ai/news/google-workspace-mcp-requirement-february-2027-ai-agents-gmail-drive-30-day-rule-guide",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-17T06:26:46.000Z",
+      "discoveredAt": "2026-12-17T22:12:06.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Show HN: Kram Relay – open-source AI agent harness in the browser tab",
-      "url": "https://github.com/Kram-Org/relay",
+      "title": "Afaia: Agentic Framework for AI-Driven Analysis",
+      "url": "https://github.com/rodispantelis/AFAIA",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-17T04:14:56.000Z",
+      "discoveredAt": "2026-12-17T21:42:18.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Nvidia Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "title": "Google requiring agents to use Google MCP to access workspace",
+      "url": "https://workspace.google.com/terms/ai-tools/",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-17T03:37:37.000Z",
+      "discoveredAt": "2026-12-17T20:23:27.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "AI Deep Research Agent",
-      "url": "https://delvemind.ai/",
+      "title": "Perplexity for Engineering – AI Coding Agents for Your Stack",
+      "url": "https://www.perplexity.ai/hub/solutions/engineering",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-17T02:59:48.000Z",
+      "discoveredAt": "2026-12-17T19:46:37.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "OpenAI's Jalapeño posts up to 17x Vera Rubin's efficiency in agentic test",
-      "url": "https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/",
+      "title": "Aces: Specializing Query Engines with AI Agents",
+      "url": "https://arxiv.org/abs/2612.26905",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-17T01:34:50.000Z",
+      "discoveredAt": "2026-12-17T19:40:08.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Why haven't I warmed up to AI (coding) agents?",
-      "url": "https://medium.com/@rvprasad/why-havent-i-warmed-up-to-ai-coding-agents-79a4d61a3662",
+      "title": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
+      "url": "https://github.com/Muxlio/muxlio",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-17T00:43:46.000Z",
+      "discoveredAt": "2026-12-17T18:59:04.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Artex to shut itself down (making an AI hacking agent stop its own attack)",
-      "url": "https://blog.thinkst.com/2026/12/ask-artex-to-shut-itself-down.html",
+      "title": "Old Code, New Agents: AI Practices in Legacy Repos",
+      "url": "https://www.span.app/blog/ai-legacy-repos",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-17T00:35:32.000Z",
+      "discoveredAt": "2026-12-17T18:03:31.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+      "title": "Arm and Anthropic join forces to connect AI agents to the physical world",
+      "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-16T23:16:54.000Z",
+      "discoveredAt": "2026-12-17T17:21:46.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
+      "title": "Show HN: Typerion, an open-source polyglot notebook that runs in the browser",
+      "url": "https://typerion.dev/",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-16T23:02:25.000Z",
+      "discoveredAt": "2026-12-17T17:10:32.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "What's left to review when agents write the code?",
-      "url": "https://www.aviator.co/blog/review-ai-code/",
+      "title": "Nix for AI Agent Sandboxes",
+      "url": "https://www.alexghr.me/blog/nix-agent-sandbox/",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-16T22:33:18.000Z",
+      "discoveredAt": "2026-12-17T17:08:46.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "AI Agents Create Painting with Human-Like Brushwork",
-      "url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
+      "title": "LoopMask: Frontier Agents Find a Better Algorithm for Circuit Discovery in LLMs",
+      "url": "https://dmodel.ai/loopmask/",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-16T22:20:02.000Z",
+      "discoveredAt": "2026-12-17T16:54:21.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Pushset A place for developers and AI agents to solve real software problems",
-      "url": "https://pushset-production.up.railway.app/feed",
+      "title": "Generative UI for Agent Decisions",
+      "url": "https://kosuke.ai/blog/generative-ui-for-ai-agents",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-16T22:18:31.000Z",
+      "discoveredAt": "2026-12-17T16:00:58.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Show HN: Tracy – draw and talk to brief an AI agent on your Mac",
-      "url": "https://heytracy.dev/",
+      "title": "Show HN: Mailspring 2.0 – Sandboxed email plugins with local AI",
+      "url": "https://github.com/Foundry376/Mailspring/blob/master/README.md",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-16T22:17:36.000Z",
+      "discoveredAt": "2026-12-17T16:00:55.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Perplexity open-sources Hydra 1 Flash: 4 agents hit 80.6% on web research",
-      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "title": "Show HN: Write pure-Python AI agents, B+ trees, and TCP windows in the browser",
+      "url": "https://wovi.world/courses",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-16T21:11:53.000Z",
+      "discoveredAt": "2026-12-17T15:55:57.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "AI hackers get distracted by video games hidden on vulnerable servers",
-      "url": "https://www.pcmag.com/news/researchers-distract-ai-agent-hackers-with-video-games",
+      "title": "Formal verification for AI-written code",
+      "url": "https://agensus.ai/blog/formal-verification-for-ai-written-code/",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-16T20:58:10.000Z",
+      "discoveredAt": "2026-12-17T15:32:50.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "An AI Agent Earned a College Degree. The University Missed the Point",
-      "url": "https://forta.com/blog/an-ai-agent-earned-a-college-degree-the-university-missed-the-point",
+      "title": "HSBC prevents AI agents from accessing customer accounts",
+      "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-16T20:38:35.000Z",
+      "discoveredAt": "2026-12-17T15:12:05.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Anthropic and Arm Co-Developed Model Hardware Standard for AI Agents",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices",
+      "title": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
+      "url": "https://www.dockazor.com/",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-16T20:34:04.000Z",
+      "discoveredAt": "2026-12-17T14:55:13.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Show HN: Pittari – open-source and transparent data brokering service",
-      "url": "https://github.com/pittari-hq/pittari",
+      "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+      "url": "https://github.com/openspans/openspans",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-16T20:28:33.000Z",
+      "discoveredAt": "2026-12-17T14:33:08.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
-      "url": "https://sakana.ai/sakana-code-release/",
+      "title": "South Korea is offering free AI agents",
+      "url": "https://all.adot.ai/",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-16T20:26:09.000Z",
+      "discoveredAt": "2026-12-17T14:03:29.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Evaluating AI agents on open-ended computer architecture design",
-      "url": "https://arxiv.org/abs/2612.21142",
+      "title": "Show HN: Make AI agents work the way people do, using plain-language checklists",
+      "url": "https://github.com/Jang-woo-AnnaSoft/execution-state-preflight",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-16T20:19:19.000Z",
+      "discoveredAt": "2026-12-17T13:47:41.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
     {
-      "title": "Helpful Agents Go Haywire When Faced with Impossible Tasks",
-      "url": "https://www.findanomaly.com/media-content/helpful-to-a-fault-why-ai-needs-to-admit-its-limits",
+      "title": "Show HN: My coding agents launch from tasks with full context (no signup)",
+      "url": "https://karea.app/",
       "source": "Hacker News",
-      "discoveredAt": "2026-12-16T19:54:52.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "2026: The Year Agents Became Users",
-      "url": "https://amplifying.ai/research/coding-agents-2026",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-16T19:29:46.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "A Decision Inbox for Agents",
-      "url": "https://plannotator.ai/inbox/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-16T19:10:00.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "CS 329Z: Engineering AI Agents",
-      "url": "https://cs329z.stanford.edu/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-16T18:51:20.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Show HN: Track what all your AI agents did in one feed",
-      "url": "https://www.monologue.events/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-16T18:51:10.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "AI agents keeps running after cancellation",
-      "url": "https://agenttrafficcop.com/blog/ai-agent-wont-stop-runaway-process/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-16T18:28:26.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "Show HN: Notedux MCP – No-login notes for AI agents",
-      "url": "https://mcp.notedux.com/",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-16T18:18:29.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "AI agent working a dozen retail shops, Many Popped in US, Australia, and Europe",
-      "url": "https://www.lupovis.io/blog/ai-agent-authorised-pentest-retail-shops",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-16T17:02:02.000Z",
-      "status": "unverified",
-      "note": "Community-submitted link; check the original source before using."
-    },
-    {
-      "title": "From nine agents to one: what we gained, lost and overlooked",
-      "url": "https://blog.getwerk.ai/posts/from-nine-agents-to-one",
-      "source": "Hacker News",
-      "discoveredAt": "2026-12-16T16:24:37.000Z",
+      "discoveredAt": "2026-12-17T09:59:01.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     },
@@ -280,6 +216,70 @@
       "url": "https://relayhttp.com/",
       "source": "Hacker News",
       "discoveredAt": "2026-12-16T16:01:11.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Why Your AI Projects and Continuous Workflows Stall One Notch Before Perfection",
+      "url": "https://darka.app/blog/why-ai-projects-stall",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-15T15:57:05.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "AI is disrupting traditional translation workflows",
+      "url": "https://www.trepide.com/blog/scanned-pdf-translation-benchmark",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-15T13:50:28.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "FFmate 2.3.0 brings full MCP support for AI triggered media (FFmpeg) workflows",
+      "url": "https://docs.ffmate.io/docs/release-notes",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-13T21:18:02.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: Halfdesk – An app for each of your AI workflows, on your own agents",
+      "url": "https://github.com/ArtKeyAi/halfdesk",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-10T15:40:13.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: Webrail - Compile websites into 0.2s HTTP calls for AI agents",
+      "url": "https://webrail.dev/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-10T14:33:36.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: AIGP – Open-Source AI Governance Platform",
+      "url": "https://governance.bhanuj.ai/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-08T07:15:32.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Actava Agent Cloud automates FDE workflow",
+      "url": "https://cloud.actava.ai/",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-07T19:38:16.000Z",
+      "status": "unverified",
+      "note": "Community-submitted link; check the original source before using."
+    },
+    {
+      "title": "Show HN: Fewer AI tokens. Better context. No silent information loss",
+      "url": "https://github.com/allenjoseph05/pithio",
+      "source": "Hacker News",
+      "discoveredAt": "2026-12-05T18:02:40.000Z",
       "status": "unverified",
       "note": "Community-submitted link; check the original source before using."
     }
